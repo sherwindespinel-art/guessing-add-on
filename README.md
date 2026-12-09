@@ -1,11 +1,4 @@
 
-#include <stdio.h>
-#include <stdlib.h>
-#include <stdbool.h>
-#include <time.h>
-#include <ctype.h>
-#include <string.h>
-
 // Function declarations
 void user();
 void delay(int number_of_seconds);
